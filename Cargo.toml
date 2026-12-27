@@ -1,0 +1,19 @@
+[package]
+name = "countries"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "ISO 3166 countries and subdivisions: normalize names and codes, list states and provinces"
+license = "MIT AND Unicode-3.0"
+repository = "https://github.com/coreyhaines31/rust-countries"
+readme = "README.md"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "countries"
+path = "src/main.rs"
+
+[dependencies]
