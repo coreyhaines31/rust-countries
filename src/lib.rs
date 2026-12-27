@@ -24,6 +24,11 @@ mod normalize;
 
 pub use normalize::normalize;
 
+/// Compiles and runs the Rust examples in README.md.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+struct ReadmeDoctests;
+
 use data::tables;
 
 /// The CLDR release the tables come from.
